@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>Maps AI</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+    <div id="keyScreen">
+        <h3>Connect Gemini</h3>
+        <p>Enter your Google AI Studio API key to connect to Gemini.</p>
+        <input id="apiKeyInput" type="password" class="native-input" placeholder="API Key" />
+        <button id="saveKey" class="native-btn">Continue</button>
+    </div>
+
+    <div id="chatScreen">
+        <header>
+            <div style="display: flex; align-items: center;">
+                <span class="status-dot"></span>
+                <h2>Maps AI</h2>
+            </div>
+            <button id="clearChat" title="Clear Chat">Clear</button>
+        </header>
+        
+        <div id="chat">
+            <div id="spacer"></div>
+        </div>
+        
+        <div class="input-container">
+            <div class="input-bar">
+                <input id="text" type="text" placeholder="Message" />
+                <button id="send">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="lib/marked.min.js"></script>
+    <script src="popup.js"></script>
+</body>
+</html>

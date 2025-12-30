@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Gemini for Google Maps",
+  "version": "1.0",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": [
+    "https://www.google.com/maps/*",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "permissions": ["storage", "tabs"]
+}
